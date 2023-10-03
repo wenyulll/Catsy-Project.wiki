@@ -13,6 +13,9 @@
     * Users should be able to add products to their shopping cart.
     * Users should be able to remove products from their shopping cart.
     * Users should be able to preform a "transaction" to complete their purchase.
-## Bonus: Search (Future Implementations)
+## Search (Future Implementations)
     * Users should be able to search for Products.
     * Users should be able to view the results of their search.
+## Bonus: AWS S3 (Future Implementations)
+## Bonus: User Profile (Future Implementations)
+
